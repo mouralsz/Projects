@@ -1,4 +1,5 @@
 PT-BR:
+
 Esse projeto é um site de festa junina virtual, daquele jeitinho bem brasileiro 🎉🌽.
 No site tem um contador animado marcando os dias, horas e minutos até a festa começar, e um formulário de inscrição todo especial, que usa milhos animados com JavaScript pra deixar a experiência mais divertida.
 
