@@ -14,6 +14,7 @@ Voluntariado: pra quem quiser ajudar na festa.
 Cada página tem o seu próprio CSS pra dar aquele charme no visual.
 
 English: 
+
 This project is a virtual Brazilian Festa Junina website 🎉🌽.
 It features a countdown timer showing the days, hours, and minutes until the party begins, plus a registration form with animated corns powered by JavaScript to make things more fun.
 
