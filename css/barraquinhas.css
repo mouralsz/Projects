@@ -1,0 +1,52 @@
+body {
+    background-color: #fff8e7;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.navbar-junina {
+    background-color: darkgoldenrod;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-junina .nav-link {
+    color: white;
+}
+
+.navbar-junina .nav-link:hover,
+.navbar-junina .nav-link.active {
+    color: yellow;
+    font-weight: bold;
+}
+
+.h1 {
+    color: #b22222;
+}
+
+.barraquinha .card-title {
+    color: white;
+}
+
+.barraquinha .card-text {
+    color: rgb(221, 221, 221);
+}
+
+.barraquinha {
+    background-color: #a52a2a;
+    border: 3px dashed black;
+    border-radius: 15px;
+    transition: transform 0.3s;
+}
+
+.barraquinha:hover {
+    transform: scale(1.03);
+}
+
+.footer-junina {
+    background-color: #a52a2a;
+    color: white;
+    padding: 20px;
+}

@@ -1,0 +1,78 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background-color: #fff8e7;
+}
+
+.navbar-junina {
+    background-color: darkgoldenrod;
+}
+
+.navbar-junina .nav-link {
+    color: white;
+    margin: 0 10px;
+}
+
+.navbar-junina .nav-link:hover {
+    color: yellow;
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: white;
+}
+
+.navbar-junina .nav-link.active {
+    color: yellow;
+    font-weight: bold;
+}
+
+.hero {
+    background: #a52a2a;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.img-logo {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.2rem;
+}
+
+.contador {
+    margin-top: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 10px 20px;
+    border-radius: 10px;
+    display: inline-block;
+    font-size: 1.5rem;
+}
+
+.footer-junina {
+    background-color: brown;
+    color: white;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+}
